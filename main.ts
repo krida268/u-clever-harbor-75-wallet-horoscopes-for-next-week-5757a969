@@ -1,2 +1,2 @@
-const { mkdirSync, writeFileSync } = await import("node:fs");
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; mkdirSync(outDir, { recursive: true }); writeFileSync(outDir + "/entry.txt", "Your lucky number is 3am: when you'll check the chart, buy the dip, and meet the dip's whole family.");
+const { mkdirSync: mkDir, writeFileSync: putFile } = await import("node:fs"); const forecast: string = "This week, Mercury retrogrades straight into your approvals: you'll sign first and read the contract in the post-mortem.";
+const outFolder: string = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; mkDir(outFolder, { recursive: true }); putFile(`${outFolder}/entry.txt`, forecast);
